@@ -1,0 +1,7 @@
+[big6] EchoLang Conditional Core [/big]
+
+[set_health=100]
+[sub_health=40]
+[print_health]
+
+[if_health_less_than_100]

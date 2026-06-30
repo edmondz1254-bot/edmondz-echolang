@@ -1,0 +1,9 @@
+{
+    "scopeName": "text.html.echl",
+    "patterns": [
+        {
+            "name": "entity.name.tag.echl",
+            "match": "\\[\\/?[a-zA-Z0-9]+\\]"
+        }
+    ]
+}

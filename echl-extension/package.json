@@ -1,0 +1,26 @@
+{
+    "name": "echl-extension",
+    "displayName": "EchoLang Programming Language",
+    "version": "1.0.8",
+    "icon": "icon.png",
+    "publisher": "edmondz-echolang",
+    "description": "Natively compile and highlight your EchoLang code files",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "contributes": {
+        "languages": [{
+            "id": "echl",
+            "aliases": ["EchoLang", "echl"],
+            "extensions": [".echl"]
+        }],
+        "grammars": [{
+            "language": "echl",
+            "scopeName": "text.html.echl",
+            "path": "./syntaxes/echl.tmLanguage.json"
+        }]
+    }
+}
